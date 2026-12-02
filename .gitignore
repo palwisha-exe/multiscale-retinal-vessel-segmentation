@@ -1,0 +1,33 @@
+# MATLAB generated files
+*.asv
+*.mex*
+slprj/
+*.slxc
+*.mat
+*.m~
+*.mlx.autosave
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Local dataset and sensitive source material
+Dataset/
+**/Dataset/
+*.tif
+*.tiff
+*.jpg
+*.jpeg
